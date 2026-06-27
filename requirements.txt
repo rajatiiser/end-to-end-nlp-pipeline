@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+accelerate
+evaluate
+numpy
+pandas
+scikit-learn
+matplotlib
+pyarrow
+jupyter
